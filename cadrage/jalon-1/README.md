@@ -1,4 +1,4 @@
-# Jalon 1 — Cadrage
+# Jalon 1 — Problème, terrain et marché
 
 > **Projet :** UniTria
 >
@@ -6,7 +6,7 @@
 > * Dhiki Estelle KAFECHINA
 > * Jess-Amélie SOLA
 >
-> **Rendu :** ven. 11 déc. 2026 • tag Git `jalon-1`
+> **Rendu :** vendredi 11 décembre 2026 • Tag Git `jalon-1`
 
 ## Sommaire
 
@@ -27,25 +27,29 @@ Les équipes de recherche clinique qui suivent plusieurs essais en parallèle (q
 
 **Solution :** _[Une phrase.]_
 
-Unitria est une logiciel open source qui donne à chaque acteur une vue unique de tous ses essais : les visites à planifier dans leur fenêtre protocolaire, les tâches du jour par étude et les données à reporter, calculées à partir du schéma de visites de chaque protocole.
-
+UniTria est un projet open source et une application web qui vise à simplifier le quotidien des équipes de recherche clinique en regroupant, dans un même espace, les informations et les tâches liées à leurs différents essais.
 
 ---
 
 ## 2. Preuves terrain
 
-_[Paragraphe de synthèse des entretiens et/ou questionnaires.]_
+Pour mieux comprendre le quotidien des professionnels de la recherche clinique, nous avons recueilli leurs retours.
+Ces premiers échanges nous ont permis de mieux cerner les difficultés rencontrées sur le terrain et, surtout, de confronter nos premières idées à la réalité des pratiques.
 
 | | |
 |---|---|
-| **Qui** | • Mme B., ARC Investigateur, GHEF Site de Meaux<br>• Mme S., ARC Investigateur, GHEF Site de Meaux<br>• M. M, Pharmacien PUI, LRS 02 mais les essais cliniques Ghef Meaux de 1990-2021 <br>• M. S.,  Pharmacien PUI, GHEF Meaux<br>• M. P., Pharmacien PUI, GHEF Meaux<br>• M. L., Gastroentérologue, GHEF Meaux   |
+| **Qui** | • B.  — ARC Investigateur, GHEF Site de Meaux<br>• S. —  ARC Investigateur, GHEF Site de Meaux<br>• M.  —  Pharmacien PUI, LRS 02 mais les essais cliniques Ghef Meaux de 1990-2021 <br>• S. — Pharmacien PUI, GHEF Meaux<br>• P.  — Pharmacien PUI, GHEF Meaux<br>• L.  — Gastroentérologue, GHEF Meaux |
 | **Combien** | 1 entretien informel · 5 réponses au questionnaire |
-| **Ce que nous avons appris** | • Multiplicité des outils non connectés entre eux comme principale difficulté quotidienne. Les informations nécessaires au suivi d'un essai sont réparties entre plusieurs environnements. Les professionnels doivent donc passer d'un outil à l'autre pour retrouver, saisir ou vérifier les informations.<br>• Surcharge critique multi-protocoles chez les ARC. Les deux ARC gèrent plus de 15 essais cliniques actifs en parallèle. La complexité ne vient pas seulement de lire un dossier patient, mais de jongler mentalement entre 15+ protocoles différents.<br>• La coordination entre professionnels est un autre point de friction. Un essai clinique mobilise plusieurs acteurs dont les activités sont interdépendantes. Une difficulté rencontrée par un acteur peut avoir des conséquences sur les autres. La coordination fait partie intégrante du fonctionnement opérationnel des essais. |
-| **Ce qui contredit nos hypothèses** | • "Le pré-screening manuel est le principal problème." -> Aucune réponse ne décrit précisément le pré-screening comme le principal goulot d'étranglement.<br>• "Les professionnels ont surtout besoin d'identifier plus rapidement les patients éligibles." -> Une ARC demande prioritairement un organisateur de tâches quotidiennes.	Le besoin peut être davantage opérationnel qu'analytique.<br>• "Les informations médicales sont difficiles à exploiter." -> Une ARC mentionne surtout la multiplicité des outils non connectés.	Le problème pourrait être l'interopérabilité plutôt que l'analyse des dossiers elle-même.<br>• "La recherche clinique est principalement un problème médical." -> Une ARC mentionne le manque d'implication des investigateurs et les promoteurs, mais les autres réponses évoquent aussi des difficultés logistiques, de coordination, organisationnelles et administratives.M. L. demande d'abord des renforts humains (IDEC, IPA) et Mme B. voit le goulot dans l'implication des investigateurs.
+| **Ce que nous avons appris** | • Des outils nombreux et peu connectés. Les informations nécessaires au suivi d'un essai sont réparties entre plusieurs outils. Les professionnels doivent régulièrement passer de l'un à l'autre pour retrouver, saisir ou vérifier des informations.<br>• Une charge importante pour les ARC. Les deux ARC interrogées suivent chacune plus de 15 essais cliniques actifs en parallèle. La difficulté ne consiste donc pas uniquement à suivre les dossiers, mais aussi à jongler avec les exigences et les calendriers de nombreux protocoles.<br>• Une coordination essentielle entre les acteurs. Un essai clinique implique plusieurs professionnels dont les activités sont étroitement liées. Une difficulté rencontrée par l'un peut avoir des conséquences sur le travail des autres. La coordination est donc un enjeu important du quotidien. |
+| **Ce qui contredit nos hypothèses** | • Le pré-screening n'est pas nécessairement le principal problème. Aucune des réponses recueillies ne désigne clairement l'analyse manuelle des dossiers comme le principal frein au quotidien.<br>• Le besoin ne concerne pas uniquement l'identification des patients éligibles. Une ARC exprime notamment le besoin d'un outil permettant de mieux organiser les tâches quotidiennes. Le besoin pourrait donc être davantage organisationnel qu'analytique.<br>• La difficulté ne vient pas uniquement des données médicales. La multiplicité des outils et leur manque de connexion ressortent davantage que les difficultés d'analyse des dossiers.<br>• Les difficultés dépassent le cadre médical. Les retours évoquent également des problèmes de coordination, d'organisation et de disponibilité des professionnels. L. souligne notamment le besoin de renforts humains (IDEC, IPA), tandis que B. met en avant le manque d'implication des investigateurs.
 
 **Liens vers les preuves**
 
-- Questionnaire : _[lien]_
+- Questionnaires : 
+<br>ARC : https://forms.gle/5ip93shuJzLpxPae8
+<br>PUI : https://forms.gle/AVsNkXZGpusoxu1V7
+<br>Praticiens : https://forms.gle/qjxbvHVF4cZp5QNV6
+<br>DSI : https://forms.gle/yWDitNNYGCLaRSz26 
 - Résultats du questionnaire : _[lien]_
 - Comptes rendus d'entretiens : _[liens — uniquement avec l'accord des personnes interrogées]_
 
@@ -64,10 +68,10 @@ _[Paragraphe de synthèse des entretiens et/ou questionnaires.]_
 ![Matrice de positionnement](./matrice-positionnement.png)
 
 
-**Axe Vertical — _[Coordination]_ :** Les frictions viennent des dépendances entre ARC, investigateurs et PUI ; un outil individuel ne les réduit pas, un espace partagé le peut.
-<br>**Axe Horizontal — _[Périmètre couvert]_ :** La surcharge naît de la somme des protocoles, donc un outil qui ne voit qu'une étude (celui du promoteur) ne peut pas la résoudre ; il faut couvrir tout le portefeuille du centre.
+**Axe vertical — _[Niveau de coordination]_ :** les difficultés rencontrées ne concernent pas uniquement un professionnel. Elles impliquent souvent plusieurs acteurs (ARC, investigateurs, PUI). Un outil partagé peut faciliter les échanges et améliorer la coordination entre eux.
+<br>**Axe horizontal — _[Périmètre couvert]_ :** les professionnels doivent gérer plusieurs essais simultanément. Un outil limité à un seul protocole ne permet pas d'avoir une vision globale de l'activité du centre. Il est donc important de pouvoir suivre l'ensemble des essais au même endroit.
 
-### Tableau comparatif
+### Tableau comparatif des alternatives
 
 | Alternative | Type | Connexion aux autres outils (eCRF, IWRS, DPI) | Forces | Faiblesses | Limites |
 |---|---|---|---|---|---|
@@ -79,8 +83,6 @@ _[Paragraphe de synthèse des entretiens et/ou questionnaires.]_
 | LibreClinica (EDC) | EDC open source (LGPL/GPL-3.0), successeur d'OpenClinica | Échanges au format CDISC ODM hérités d'OpenClinica | Open source ; communauté européenne (RWTH Aachen, DKFZ, ReliaTec) ; base OpenClinica éprouvée | Interface et documentation en anglais ; déploiement Java côté serveur | Sert le promoteur académique pour saisir les données d'un essai, pas le centre pour coordonner plusieurs essais |
 
 ### Conclusion : créer un nouveau projet ou contribuer à un projet existant ?
-
-<!-- 3 lignes maximum. -->
 
 Les outils des promoteurs sont fermés et imposés essai par essai, et l'intégration au DPI est lourde (éditeur, DSI, sécurité). Unitria ne promet donc pas de « tout connecter » : c'est une vue unique et partagée, alimentée par le schéma de visites de chaque protocole, qui réduit les ressaisies entre acteurs. Des connecteurs (agenda du DPI, export vers l'eCRF) sont une hypothèse pour plus tard, à étudier en J2. Le concurrent à battre est Excel : gratuit, connu et sans intégration à faire.
 
@@ -97,4 +99,12 @@ Les outils des promoteurs sont fermés et imposés essai par essai, et l'intégr
 
 ## Déclaration d'usage de l'IA
 
-Claude (Anthropic, modèle Opus 5.5) a servi à rechercher et résumer les sources publiques sur les alternatives, à synthétiser les réponses au questionnaire et à produire une première version de ce README et des deux visuels. Le questionnaire a été conçu, diffusé et dépouillé par l'équipe ; l'IA n'a interrogé personne. L'équipe a relu, corrigé et reste responsable de l'ensemble. 
+Nous avons utilisé Claude (Anthropic, modèle Opus 5.5) comme outil d'aide au travail, notamment pour :
+
+- Rechercher et synthétiser des informations publiques sur les solutions existantes.
+- Organiser et synthétiser les réponses au questionnaire.
+- Préparer une première version de ce README et des supports visuels.
+
+Le questionnaire a été conçu, diffusé et analysé par notre équipe. L'intelligence artificielle n'a participé ni aux échanges avec les professionnels ni au recueil des témoignages.
+
+Tous les contenus produits avec son aide ont été relus et corrigés par l'équipe. Nous restons pleinement responsables des informations présentées et des choix effectués dans le cadre de ce projet.
