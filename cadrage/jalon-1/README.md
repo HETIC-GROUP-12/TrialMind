@@ -107,6 +107,6 @@ Tous les contenus produits avec son aide ont été relus et corrigés par l'équ
 | Membre | Fiche |
 |---|---|
 | Dhiki Estelle Kafechina | [kafechina-dhiki-estelle-contribution-critique.md](./kafechina-dhiki-estelle-contribution-critique.md)
-| Jess-Amélie Sola | [jess-amelie-sola-contribution-critique.md](./jess-amelie-sola-contribution-critique.md)
+| Jess-Amélie Sola | [sola-jess-amelie-contribution-critique.md](./sola-jess-amelie-contribution-critique.md)
 
 ---
