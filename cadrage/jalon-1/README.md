@@ -50,14 +50,14 @@ Ces premiers échanges nous ont permis de mieux cerner les difficultés rencontr
 <br>PUI : https://forms.gle/AVsNkXZGpusoxu1V7
 <br>Praticiens : https://forms.gle/qjxbvHVF4cZp5QNV6
 <br>DSI : https://forms.gle/yWDitNNYGCLaRSz26 
-- Résultats du questionnaire : [reponses_questionnaires-essais_cliniques.xlsx](./reponses_questionnaires-essais_cliniques.xlsx)
-- Comptes rendus d'entretiens : _[liens — uniquement avec l'accord des personnes interrogées]_
+- Résultats du questionnaire : [ici](./reponses_questionnaires-essais_cliniques.xlsx)
+- Comptes rendus d'entretiens : [ici] (./compte-rendu-entretiens.md)
 
 ---
 
 ## 3. Carte des parties prenantes
 
-![Carte des parties prenantes](./carte-parties-prenantes.png)
+![Carte des parties prenantes](./parties-prenantes.png)
 
 ---
 
