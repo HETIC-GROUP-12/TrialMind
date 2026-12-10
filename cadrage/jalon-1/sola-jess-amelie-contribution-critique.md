@@ -3,7 +3,7 @@
 **Ce que j'ai produit.**
 - Questionnaires [ARC](https://forms.gle/5ip93shuJzLpxPae8), [PUI](https://forms.gle/AVsNkXZGpusoxu1V7), [praticiens](https://forms.gle/qjxbvHVF4cZp5QNV6) et [DSI](https://forms.gle/yWDitNNYGCLaRSz26) : conception, diffusion au GHEF Meaux et analyse ([compte rendu](./compte-rendu-entretiens.md)).
 - Première liste de concurrents, reprise dans le [tableau comparatif](./README.md#4-paysage-concurrentiel).
-- Recentrage sur la coordination multi-essais / intervenants professionnels, et arbitrages sur l'[énoncé](./README.md#1-énoncé-en-deux-phrases), la [carte](./carte-parties-prenantes.png) et la [matrice](./matrice-positionnement.png).
+- Recentrage sur la coordination multi-essais / intervenants professionnels, et arbitrages sur l'[énoncé](./README.md#1-énoncé-en-deux-phrases), la [carte](./parties-prenantes.png) et la [matrice](./matrice-positionnement.png).
 
 **Ce que je remets en question.** Le terrain a confirmé un besoin réel, mais sur une base encore étroite : 5 réponses d'un seul hôpital, dont 2 d'ARC, et aucune de DSI. Il reste à le confirmer ailleurs et à le chiffrer. Phoenix CTMS, CRIO et EASYDORE occupent déjà notre quadrant : c'est un bon signe pour le besoin, et à nous de préciser notre valeur ajoutée.
 
