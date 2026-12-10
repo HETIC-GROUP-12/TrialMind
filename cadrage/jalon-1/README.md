@@ -51,7 +51,7 @@ Ces premiers échanges nous ont permis de mieux cerner les difficultés rencontr
 <br>Praticiens : https://forms.gle/qjxbvHVF4cZp5QNV6
 <br>DSI : https://forms.gle/yWDitNNYGCLaRSz26 
 - Résultats du questionnaire : [ici](./reponses_questionnaires-essais_cliniques.xlsx)
-- Comptes rendus d'entretiens : [ici] (./compte-rendu-entretiens.md)
+- Comptes rendus d'entretiens : [ici](./compte-rendu-entretiens.md)
 
 ---
 
