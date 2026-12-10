@@ -92,7 +92,7 @@ Les outils des promoteurs sont fermés et imposés essai par essai, et l'intégr
 
 | Membre | Fiche |
 |---|---|
-| Dhiki Estelle Kafechina | [estelle-dhiki-kafechina-contribution-critique.md](./estelle-dhiki-kafechina-contribution-critique.md)
+| Dhiki Estelle Kafechina | [kafechina-dhiki-estelle-contribution-critique.md](kafechina-dhiki-estelle-contribution-critique.md./)
 | Jess-Amélie Sola | [jess-amelie-sola-contribution-critique.md](./jess-amelie-sola-contribution-critique.md)
 
 ---
