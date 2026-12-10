@@ -14,8 +14,8 @@
 2. [Preuves terrain](#2-preuves-terrain)
 3. [Carte des parties prenantes](#3-carte-des-parties-prenantes)
 4. [Paysage concurrentiel](#4-paysage-concurrentiel)
-5. [Contribution et regard critique](#contribution-et-regard-critique)
-6. [Déclaration d'usage de l'IA](#déclaration-dusage-de-lia)
+5. [Déclaration d'usage de l'IA](#déclaration-dusage-de-lia)
+6. [Contribution et regard critique](#contribution-et-regard-critique)
 
 ---
 
@@ -86,16 +86,7 @@ Ces premiers échanges nous ont permis de mieux cerner les difficultés rencontr
 
 Les outils des promoteurs sont fermés et imposés essai par essai, et l'intégration au DPI est lourde (éditeur, DSI, sécurité). Unitria ne promet donc pas de « tout connecter » : c'est une vue unique et partagée, alimentée par le schéma de visites de chaque protocole, qui réduit les ressaisies entre acteurs. Des connecteurs (agenda du DPI, export vers l'eCRF) sont une hypothèse pour plus tard, à étudier en J2. Le concurrent à battre est Excel : gratuit, connu et sans intégration à faire.
 
----
 
-## Contribution et regard critique
-
-| Membre | Fiche |
-|---|---|
-| Dhiki Estelle Kafechina | [kafechina-dhiki-estelle-contribution-critique.md](kafechina-dhiki-estelle-contribution-critique.md./)
-| Jess-Amélie Sola | [jess-amelie-sola-contribution-critique.md](./jess-amelie-sola-contribution-critique.md)
-
----
 
 ## Déclaration d'usage de l'IA
 
@@ -108,3 +99,14 @@ Nous avons utilisé Claude (Anthropic, modèle Opus 5.5) comme outil d'aide au t
 Le questionnaire a été conçu, diffusé et analysé par notre équipe. L'intelligence artificielle n'a participé ni aux échanges avec les professionnels ni au recueil des témoignages.
 
 Tous les contenus produits avec son aide ont été relus et corrigés par l'équipe. Nous restons pleinement responsables des informations présentées et des choix effectués dans le cadre de ce projet.
+
+---
+
+## Contribution et regard critique
+
+| Membre | Fiche |
+|---|---|
+| Dhiki Estelle Kafechina | [kafechina-dhiki-estelle-contribution-critique.md](./kafechina-dhiki-estelle-contribution-critique.md)
+| Jess-Amélie Sola | [jess-amelie-sola-contribution-critique.md](./jess-amelie-sola-contribution-critique.md)
+
+---
