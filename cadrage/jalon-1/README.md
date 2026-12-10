@@ -27,7 +27,7 @@ Les équipes de recherche clinique qui suivent plusieurs essais en parallèle (q
 
 **Solution :** _[Une phrase.]_
 
-UniTria est un projet open source et une application web qui vise à simplifier le quotidien des équipes de recherche clinique en regroupant, dans un même espace, les informations et les tâches liées à leurs différents essais.
+UniTria est un projet open source et une application web qui simplifie le quotidien des équipes de recherche clinique en regroupant, dans un même espace, les informations et les tâches de leurs différents essais, calculées de façon déterministe à partir des règles de chaque protocole, l'IA restant une option que l'utilisateur active s'il le souhaite.
 
 ---
 
@@ -84,7 +84,7 @@ Ces premiers échanges nous ont permis de mieux cerner les difficultés rencontr
 
 ### Conclusion : créer un nouveau projet ou contribuer à un projet existant ?
 
-Les outils des promoteurs sont fermés et imposés essai par essai, et l'intégration au DPI est lourde (éditeur, DSI, sécurité). Unitria ne promet donc pas de « tout connecter » : c'est une vue unique et partagée, alimentée par le schéma de visites de chaque protocole, qui réduit les ressaisies entre acteurs. Des connecteurs (agenda du DPI, export vers l'eCRF) sont une hypothèse pour plus tard, à étudier en J2. Le concurrent à battre est Excel : gratuit, connu et sans intégration à faire.
+Les outils des promoteurs sont fermés et imposés essai par essai, et l'intégration au DPI est lourde (éditeur, DSI, sécurité). UniTria ne promet donc pas de « tout connecter » : c'est une vue unique et partagée, alimentée par le schéma de visites de chaque protocole, qui réduit les ressaisies entre acteurs. Son fonctionnement est déterministe : les fenêtres de visite et les tâches sont calculées à partir de règles explicites, ce qui rend chaque résultat prévisible et vérifiable, une exigence en recherche clinique. L'IA (aide à la lecture d'un protocole ou au pré-screening, par exemple) n'est pas nécessaire au fonctionnement : l'utilisateur l'active s'il le souhaite. Des connecteurs (agenda du DPI, export vers l'eCRF) sont une hypothèse pour plus tard, à étudier en J2. Le concurrent à battre est Excel : gratuit, connu et sans intégration à faire.
 
 
 
